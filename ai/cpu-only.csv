@@ -1,0 +1,4 @@
+model,size_gb,cold_start_s,gen_tok_s,ram_gb,note
+qwen2.5 3B,1.9,2.3,17,2.5,快 但事实容易错
+qwen2.5 7B,4.7,5.1,7.8,5.3,质量明显好 慢一倍
+deepseek-coder 6.7B,3.8,8.3,9.2,11.4,通用问答会拒答
