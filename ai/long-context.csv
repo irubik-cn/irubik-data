@@ -1,0 +1,6 @@
+model,context,material_tokens,read_s,gen_tok_s,ram_peak_gb,needle_found
+Qwen2.5 7B,4k,3561,83,7.1,4.9,yes
+Qwen2.5 7B,8k,7117,184,5.7,5.3,yes
+Qwen2.5 7B,16k,14170,437,3.2,5.7,yes
+Qwen2.5 3B,8k,7117,94,12.3,2.4,yes
+Qwen2.5 3B,16k,14170,241,8.0,2.7,yes
